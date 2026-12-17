@@ -29,7 +29,7 @@
 cd $(dirname $0) ; CWD=$(pwd)
 
 PRGNAM=rstudio
-VERSION=${VERSION:-2026.11.0+203}
+VERSION=${VERSION:-2026.12.0+298}
 BUILD=${BUILD:-1}
 TAG=${TAG:-_DBs}
 PKGTYPE=${PKGTYPE:-tgz}
@@ -70,8 +70,8 @@ ar x $CWD/$PRGNAM-$DEBVER-$PRCNAM.deb data.tar.xz
 mkdir -p $PRGNAM-$VERSION
 tar -xvf data.tar.xz -C $PRGNAM-$VERSION --no-same-owner
 rm data.tar.xz
-
 cd $PRGNAM-$VERSION
+
 find . ! -type l    -a \( \
   \(     -perm /111 -a ! -perm 755 -a -exec chmod -f 755 {} + \) -o \
   \(   ! -perm /111 -a ! -perm 644 -a -exec chmod -f 644 {} + \) \)
